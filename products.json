@@ -1,0 +1,54 @@
+{
+"event": "Cairo Vintage Souq (sample list)",
+"version": 0,
+"products": [
+"Sample Name Tag",
+"Sample Keychain"
+],
+"prices": {
+"Sample Name Tag": {
+"price": 150,
+"keys": 0,
+"component": false,
+"requires": ""
+},
+"Sample Keychain": {
+"price": 100,
+"keys": 0,
+"component": false,
+"requires": ""
+}
+},
+"items": [
+{
+"c": "V-0001",
+"n": "TEST ONE",
+"product": "Sample Name Tag",
+"k": "Blue",
+"d": "",
+"s": 3,
+"y": "",
+"r": 0
+},
+{
+"c": "V-0002",
+"n": "TEST TWO",
+"product": "Sample Name Tag",
+"k": "Pink",
+"d": "",
+"s": 2,
+"y": "",
+"r": 0
+},
+{
+"c": "V-0003",
+"n": "",
+"product": "Sample Keychain",
+"k": "Mixed colors",
+"d": "",
+"s": 10,
+"y": "",
+"r": 0
+}
+]
+}
