@@ -1,6 +1,6 @@
 {
 "event": "Cairo Vintage Souq – Dec 2026",
-"version": 1,
+"version": 2,
 "products": [
 "3D Desk Name Tag",
 "Jersey Holder - Club Teams",
@@ -154,7 +154,7 @@
 "product": "3D Desk Name Tag",
 "k": "Pink",
 "d": "Bubbly font",
-"s": 2,
+"s": 1,
 "y": "",
 "r": 0
 },
@@ -224,7 +224,7 @@
 "product": "3D Desk Name Tag",
 "k": "Pink",
 "d": "Bubbly font",
-"s": 2,
+"s": 1,
 "y": "",
 "r": 0
 },
@@ -304,7 +304,7 @@
 "product": "3D Desk Name Tag",
 "k": "Flamingo Pink",
 "d": "Bubbly font",
-"s": 2,
+"s": 1,
 "y": "",
 "r": 0
 },
